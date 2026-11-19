@@ -1,0 +1,17 @@
+# Environnement virtuel
+.venv/
+
+# Base de données locale
+db.sqlite3
+
+# Fichiers compilés Python
+__pycache__/
+*.pyc
+
+# Variables d'environnement / secrets
+.env
+
+# Éditeurs et système
+.vscode/
+.idea/
+Thumbs.db
